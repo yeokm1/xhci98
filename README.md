@@ -1,10 +1,10 @@
 # xhci98
 
+> xHCI98's successor is now at Retro Driver Consortium under community maintainership, please use this project from now: https://github.com/Retro-Driver-Consortium/rdc-usb-windows
+
 xHCI98 is a USB host controller driver (HCD) for xHCI (USB 3.x) controllers on Windows 98 SE, ME, 2000, XP (x86/x64), Vista (x86/x64) and 7 (x86/x64).
 
 Experimental support for USB4 and Thunderbolt 3/4 is also included, on those systems and on Windows 8, 8.1 and 10 (x86/x64), where the USB drivers are an optional install beside it.
-
-> xHCI98 successor development will soon continue in a GitHub organisation under shared community maintainership. Barring any major problems, this should be the final release here. You can continue to use xHCI98 and to report issues here in this repo, they will be handled in the successor. Watch this organisation for more details: https://github.com/Retro-Driver-Consortium
 
 Supported:
 
